@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.17)
 
 project(swengine LANGUAGES CUDA CXX)
 
-add_executable(swengine WIN32  
+add_executable(swengine WIN32  test
 "main.cc" 
 "scene_controller.cc"
 "image-processing/stbi.cc"
